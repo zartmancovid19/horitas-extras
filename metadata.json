@@ -1,0 +1,8 @@
+{
+  "name": "Control de Horas Extras",
+  "description": "An application for employees to log overtime with photo and geolocation evidence, and for administrators to manage and export reports.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
